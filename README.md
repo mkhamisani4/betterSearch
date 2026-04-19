@@ -5,6 +5,7 @@ macOS menu bar search app to locate and open files in `Desktop`, `Documents`, an
 ## Run it on your Mac
 
 1. Clone the repo.
+   `git clone https://github.com/mkhamisani4/betterSearch.git`
 2. Open `fixingsearchbar.xcodeproj` in Xcode.
 3. Press `Run` at the top left.
 4. Click the magnifying glass in your menu bar.
